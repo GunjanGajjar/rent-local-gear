@@ -1,0 +1,59 @@
+{
+    "short_name": "Rent Local Gear",
+    "name": "Rent Local Gear - India's Equipment Rental Platform",
+    "description": "Rent construction equipment, tools, electronics, and more across India with secure UPI payments.",
+    "icons": [
+      {
+        "src": "favicon.ico",
+        "sizes": "64x64 32x32 24x24 16x16",
+        "type": "image/x-icon"
+      },
+      {
+        "src": "logo192.png",
+        "type": "image/png",
+        "sizes": "192x192"
+      },
+      {
+        "src": "logo512.png",
+        "type": "image/png", 
+        "sizes": "512x512"
+      }
+    ],
+    "start_url": ".",
+    "display": "standalone",
+    "theme_color": "#007bff",
+    "background_color": "#ffffff",
+    "orientation": "portrait-primary",
+    "category": ["business", "shopping", "utilities"],
+    "lang": "en-IN",
+    "scope": "/",
+    "shortcuts": [
+      {
+        "name": "Search Equipment",
+        "short_name": "Search",
+        "description": "Search for rental equipment",
+        "url": "/search",
+        "icons": [{ "src": "icon-search.png", "sizes": "96x96" }]
+      },
+      {
+        "name": "Add Item",
+        "short_name": "List Item",
+        "description": "List your equipment for rent",
+        "url": "/add-item",
+        "icons": [{ "src": "icon-add.png", "sizes": "96x96" }]
+      },
+      {
+        "name": "My Bookings",
+        "short_name": "Bookings",
+        "description": "View your rental bookings",
+        "url": "/dashboard/bookings",
+        "icons": [{ "src": "icon-bookings.png", "sizes": "96x96" }]
+      }
+    ],
+    "related_applications": [
+      {
+        "platform": "webapp",
+        "url": "https://rentlocalgear.com/manifest.json"
+      }
+    ]
+  }

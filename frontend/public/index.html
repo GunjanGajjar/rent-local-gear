@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content="India's Premier Equipment Rental Platform - Rent construction equipment, tools, electronics, and more across major Indian cities. Secure payments via UPI, cards, and netbanking." />
+    <meta name="keywords" content="equipment rental India, construction equipment rental, tools rental, electronics rental, camera rental, JCB rental, excavator rental, power tools rental, UPI payments" />
+    <meta name="author" content="Rent Local Gear" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://rentlocalgear.com/" />
+    <meta property="og:title" content="Rent Local Gear - India's Premier Equipment Rental Platform" />
+    <meta property="og:description" content="Rent construction equipment, tools, electronics, and more across India. Secure UPI payments, verified owners, comprehensive insurance." />
+    <meta property="og:image" content="%PUBLIC_URL%/og-image.jpg" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://rentlocalgear.com/" />
+    <meta property="twitter:title" content="Rent Local Gear - India's Premier Equipment Rental Platform" />
+    <meta property="twitter:description" content="Rent construction equipment, tools, electronics, and more across India. Secure UPI payments, verified owners, comprehensive insurance." />
+    <meta property="twitter:image" content="%PUBLIC_URL%/twitter-image.jpg" />
+
+    <!-- Geo tags for Indian market -->
+    <meta name="geo.region" content="IN" />
+    <meta name="geo.placename" content="India" />
+
+    <!-- Structured data for search engines -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Rent Local Gear",
+        "description": "India's Premier Equipment Rental Platform",
+        "url": "https://rentlocalgear.com",
+        "telephone": "+91-80-XXXX-XXXX",
+        "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "IN"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "20.5937",
+            "longitude": "78.9629"
+        },
+        "sameAs": [
+            "https://www.facebook.com/rentlocalgear",
+            "https://www.twitter.com/rentlocalgear",
+            "https://www.instagram.com/rentlocalgear"
+        ]
+    }
+    </script>
+
+    <!-- Preconnect to external domains for performance -->
+    <link rel="preconnect" href="https://res.cloudinary.com" />
+    <link rel="preconnect" href="https://checkout.razorpay.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Google Fonts for better typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Razorpay Checkout -->
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+
+    <title>Rent Local Gear - India's Premier Equipment Rental Platform</title>
+</head>
+<body>
+    <noscript>
+        <div style="padding: 20px; text-align: center; font-family: Arial, sans-serif;">
+            <h1>JavaScript Required</h1>
+            <p>You need to enable JavaScript to run this app.</p>
+            <p>Rent Local Gear requires JavaScript for the best experience.</p>
+        </div>
+    </noscript>
+
+    <!-- Main React root -->
+    <div id="root"></div>
+
+    <!-- Loading indicator for slow connections -->
+    <div id="initial-loading" style="
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 9999;
+        font-family: 'Inter', sans-serif;
+    ">
+        <div style="text-align: center;">
+            <div style="
+                width: 50px;
+                height: 50px;
+                border: 3px solid #f3f3f3;
+                border-top: 3px solid #007bff;
+                border-radius: 50%;
+                animation: spin 1s linear infinite;
+                margin: 0 auto 20px;
+            "></div>
+            <h2 style="color: #333; margin: 0 0 10px;">Rent Local Gear</h2>
+            <p style="color: #666; margin: 0;">Loading India's Premier Rental Platform...</p>
+        </div>
+    </div>
+
+    <style>
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Hide loading screen when React loads */
+        #root:not(:empty) ~ #initial-loading {
+            display: none;
+        }
+
+        /* Global font family */
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+                'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+                sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* Code font */
+        code {
+            font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+        }
+
+        /* Remove default margins */
+        * {
+            box-sizing: border-box;
+        }
+
+        body, h1, h2, h3, h4, h5, h6, p {
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Responsive images */
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* Focus styles for accessibility */
+        *:focus {
+            outline: 2px solid #007bff;
+            outline-offset: 2px;
+        }
+
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+
+    <!-- Service Worker registration -->
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', function() {
+                navigator.serviceWorker.register('%PUBLIC_URL%/sw.js')
+                    .then(function(registration) {
+                        console.log('SW registered: ', registration);
+                    })
+                    .catch(function(registrationError) {
+                        console.log('SW registration failed: ', registrationError);
+                    });
+            });
+        }
+    </script>
+</body>
+</html>
